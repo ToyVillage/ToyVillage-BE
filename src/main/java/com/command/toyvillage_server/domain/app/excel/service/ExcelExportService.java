@@ -4,7 +4,7 @@ import com.command.toyvillage_server.domain.app.excel.presentation.ExcelExportMo
 import com.command.toyvillage_server.domain.app.excel.presentation.ExcelType;
 import com.command.toyvillage_server.domain.app.excel.service.dto.ExcelFiles;
 import com.command.toyvillage_server.domain.app.excel.service.dto.ExcelSheet;
-import com.command.toyvillage_server.domain.web.file.domain.File;
+import com.command.toyvillage_server.domain.app.file.domain.File;
 import com.command.toyvillage_server.global.aws.s3.AwsS3Provider;
 import com.command.toyvillage_server.global.error.exception.ErrorCode;
 import com.command.toyvillage_server.global.error.exception.ToyVillageException;

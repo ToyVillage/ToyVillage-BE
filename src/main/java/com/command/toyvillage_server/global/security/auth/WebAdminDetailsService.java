@@ -1,7 +1,7 @@
 package com.command.toyvillage_server.global.security.auth;
 
-import com.command.toyvillage_server.domain.web.auth.admin.domain.WebAdmin;
-import com.command.toyvillage_server.domain.web.auth.admin.domain.repository.WebAdminRepository;
+import com.command.toyvillage_server.domain.app.auth.admin.domain.WebAdmin;
+import com.command.toyvillage_server.domain.app.auth.admin.domain.repository.WebAdminRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;

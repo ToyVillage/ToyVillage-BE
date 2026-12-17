@@ -1,7 +1,7 @@
 package com.command.toyvillage_server.domain.app.work_log.domain;
 
 import com.command.toyvillage_server.domain.app.work_log.exception.WorkLogSingleOptionOnlyException;
-import com.command.toyvillage_server.domain.web.file.domain.File;
+import com.command.toyvillage_server.domain.app.file.domain.File;
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

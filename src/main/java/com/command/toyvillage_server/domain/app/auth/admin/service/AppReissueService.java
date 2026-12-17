@@ -1,9 +1,9 @@
 package com.command.toyvillage_server.domain.app.auth.admin.service;
 
-import com.command.toyvillage_server.domain.web.auth.admin.domain.RefreshToken;
-import com.command.toyvillage_server.domain.web.auth.admin.domain.repository.RefreshTokenRepository;
-import com.command.toyvillage_server.domain.web.auth.admin.exception.RefreshTokenNotFoundException;
-import com.command.toyvillage_server.domain.web.auth.admin.presentation.dto.response.TokenResponse;
+import com.command.toyvillage_server.domain.app.auth.admin.domain.RefreshToken;
+import com.command.toyvillage_server.domain.app.auth.admin.domain.repository.RefreshTokenRepository;
+import com.command.toyvillage_server.domain.app.auth.admin.exception.RefreshTokenNotFoundException;
+import com.command.toyvillage_server.domain.app.auth.admin.presentation.dto.response.TokenResponse;
 import com.command.toyvillage_server.global.security.jwt.JwtTokenProvider;
 import io.jsonwebtoken.Claims;
 import lombok.RequiredArgsConstructor;

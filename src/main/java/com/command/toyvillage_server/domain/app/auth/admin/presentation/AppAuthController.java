@@ -7,7 +7,7 @@ import com.command.toyvillage_server.domain.app.auth.admin.service.AppChangePass
 import com.command.toyvillage_server.domain.app.auth.admin.service.AppLoginService;
 import com.command.toyvillage_server.domain.app.auth.admin.service.AppLogoutService;
 import com.command.toyvillage_server.domain.app.auth.admin.service.AppReissueService;
-import com.command.toyvillage_server.domain.web.auth.admin.presentation.dto.response.TokenResponse;
+import com.command.toyvillage_server.domain.app.auth.admin.presentation.dto.response.TokenResponse;
 import com.command.toyvillage_server.global.common.response.MessageResponse;
 import com.command.toyvillage_server.global.security.jwt.RefreshTokenRequest;
 import jakarta.validation.Valid;

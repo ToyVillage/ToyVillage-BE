@@ -1,6 +1,6 @@
 package com.command.toyvillage_server.domain.web.partnership.domain;
 
-import com.command.toyvillage_server.domain.web.file.domain.File;
+import com.command.toyvillage_server.domain.app.file.domain.File;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Email;
 import lombok.*;

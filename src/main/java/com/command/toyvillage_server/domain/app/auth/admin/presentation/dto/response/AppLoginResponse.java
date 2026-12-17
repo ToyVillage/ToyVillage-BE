@@ -1,7 +1,6 @@
 package com.command.toyvillage_server.domain.app.auth.admin.presentation.dto.response;
 
 import com.command.toyvillage_server.domain.app.auth.admin.domain.AppAdmin;
-import com.command.toyvillage_server.domain.web.auth.admin.presentation.dto.response.TokenResponse;
 import com.fasterxml.jackson.annotation.JsonProperty;
 
 public record AppLoginResponse(

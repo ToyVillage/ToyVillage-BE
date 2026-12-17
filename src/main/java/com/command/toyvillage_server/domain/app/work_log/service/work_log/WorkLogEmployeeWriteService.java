@@ -11,9 +11,9 @@ import com.command.toyvillage_server.domain.app.work_log.domain.repository.WorkL
 import com.command.toyvillage_server.domain.app.work_log.exception.WorkLogTemplateNotFoundException;
 import com.command.toyvillage_server.domain.app.work_log.presentation.dto.request.WorkLogAnswerRequest;
 import com.command.toyvillage_server.domain.app.work_log.presentation.dto.request.WorkLogWriteRequest;
-import com.command.toyvillage_server.domain.web.file.domain.File;
-import com.command.toyvillage_server.domain.web.file.domain.repository.FileRepository;
-import com.command.toyvillage_server.domain.web.file.exception.FileNotFoundException;
+import com.command.toyvillage_server.domain.app.file.domain.File;
+import com.command.toyvillage_server.domain.app.file.domain.repository.FileRepository;
+import com.command.toyvillage_server.domain.app.file.exception.FileNotFoundException;
 import com.command.toyvillage_server.global.security.auth.AppAdminDetails;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.Authentication;

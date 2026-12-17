@@ -4,7 +4,7 @@ import com.command.toyvillage_server.domain.app.auth.admin.domain.AppAdmin;
 import com.command.toyvillage_server.domain.app.auth.admin.domain.AppAdminRole;
 import com.command.toyvillage_server.domain.app.auth.admin.domain.repository.AppAdminRepository;
 import com.command.toyvillage_server.domain.app.auth.admin.exception.AppAdminNotFoundException;
-import com.command.toyvillage_server.domain.web.auth.admin.domain.repository.RefreshTokenRepository;
+import com.command.toyvillage_server.domain.app.auth.admin.domain.repository.RefreshTokenRepository;
 import com.command.toyvillage_server.global.security.jwt.JwtTokenProvider;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;

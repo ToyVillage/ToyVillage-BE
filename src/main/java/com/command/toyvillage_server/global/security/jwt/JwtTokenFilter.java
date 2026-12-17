@@ -1,7 +1,7 @@
 package com.command.toyvillage_server.global.security.jwt;
 
-import com.command.toyvillage_server.domain.web.auth.admin.exception.ExpiredTokenException;
-import com.command.toyvillage_server.domain.web.auth.admin.exception.InvalidTokenException;
+import com.command.toyvillage_server.domain.app.auth.admin.exception.ExpiredTokenException;
+import com.command.toyvillage_server.domain.app.auth.admin.exception.InvalidTokenException;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

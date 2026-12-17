@@ -1,8 +1,8 @@
 package com.command.toyvillage_server.domain.web.partnership.service;
 
-import com.command.toyvillage_server.domain.web.file.domain.File;
-import com.command.toyvillage_server.domain.web.file.domain.repository.FileRepository;
-import com.command.toyvillage_server.domain.web.file.exception.FileNotFoundException;
+import com.command.toyvillage_server.domain.app.file.domain.File;
+import com.command.toyvillage_server.domain.app.file.domain.repository.FileRepository;
+import com.command.toyvillage_server.domain.app.file.exception.FileNotFoundException;
 import com.command.toyvillage_server.domain.web.partnership.domain.Partnership;
 import com.command.toyvillage_server.domain.web.partnership.domain.repository.PartnershipRepository;
 import com.command.toyvillage_server.domain.web.partnership.presentation.dto.request.PartnershipRequest;

@@ -1,8 +1,8 @@
 package com.command.toyvillage_server.domain.web.gallery.service;
 
-import com.command.toyvillage_server.domain.web.file.domain.File;
-import com.command.toyvillage_server.domain.web.file.domain.repository.FileRepository;
-import com.command.toyvillage_server.domain.web.file.exception.FileNotFoundException;
+import com.command.toyvillage_server.domain.app.file.domain.File;
+import com.command.toyvillage_server.domain.app.file.domain.repository.FileRepository;
+import com.command.toyvillage_server.domain.app.file.exception.FileNotFoundException;
 import com.command.toyvillage_server.domain.web.gallery.domain.Gallery;
 import com.command.toyvillage_server.domain.web.gallery.domain.repository.GalleryRepository;
 import com.command.toyvillage_server.domain.web.gallery.exception.GalleryNotFoundException;
