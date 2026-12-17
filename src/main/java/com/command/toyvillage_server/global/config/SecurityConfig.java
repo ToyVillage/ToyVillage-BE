@@ -78,36 +78,8 @@ public class SecurityConfig {
                     .requestMatchers("/tasks", "/tasks/**")
                             .hasAnyRole("APP_ADMIN", "MIDDLE_ADMIN")
 
-                    // faq
-                    .requestMatchers(HttpMethod.GET, "/faq", "/faq/**").permitAll()
-                    .requestMatchers("/faq", "/faq/**").hasRole("WEB_ADMIN")
-
                     // file
                     .requestMatchers(HttpMethod.POST, "/file").permitAll()
-
-                    // gallery
-                    .requestMatchers(HttpMethod.GET, "/gallery", "/gallery/**").permitAll()
-                    .requestMatchers("/gallery", "/gallery/**").hasRole("WEB_ADMIN")
-
-                    // news
-                    .requestMatchers(HttpMethod.GET, "/news", "/news/**").permitAll()
-                    .requestMatchers("/news", "/news/**").hasRole("WEB_ADMIN")
-
-                    // events
-                    .requestMatchers(HttpMethod.GET, "/events", "/events/**").permitAll()
-                    .requestMatchers("/events", "/events/**").hasRole("WEB_ADMIN")
-
-                    // partnership
-                    .requestMatchers(HttpMethod.POST, "/partnership").permitAll()
-                    .requestMatchers("/partnership", "/partnership/**").hasRole("WEB_ADMIN")
-
-                    // animal
-                    .requestMatchers(HttpMethod.GET, "/animal", "/animal/**").permitAll()
-                    .requestMatchers("/animal", "/animal/**").hasRole("WEB_ADMIN")
-
-                    // popup
-                    .requestMatchers(HttpMethod.GET, "/popup", "/popup/**").permitAll()
-                    .requestMatchers("/popup", "/popup/**").hasRole("WEB_ADMIN")
 
                     // dashboard
                     .requestMatchers(HttpMethod.GET, "/dashboard", "/dashboard/**")

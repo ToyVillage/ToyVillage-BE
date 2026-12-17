@@ -10,9 +10,6 @@ import lombok.Getter;
 public enum ErrorCode {
     METHOD_NOT_ALLOWED(405, "지원하지 않는 메서드 형식입니다."),
 
-    // popup
-    POPUP_NOT_FOUND(404, "존재하지 않는 팝업입니다."),
-
     // auth
     LOGIN_INFO_NOT_MATCHED(401, "아이디 또는 비밀번호를 확인해주세요"),
     EMAIL_NOT_MATCHED(400, "요청의 이메일이 인증된 사용자의 이메일과 일치하지 않습니다."),
@@ -26,23 +23,11 @@ public enum ErrorCode {
     INVALID_TOKEN(401, "유효하지 않은 토큰입니다."),
     REFRESH_TOKEN_NOT_FOUND(404, "refreshToken이 존재하지 않습니다."),
 
-    //faq
-    FAQ_NOT_FOUND(404, "존재하지 않는 질문 입니다."),
-
-    // animal
-    ANIMAL_NOT_FOUND(404, "존재하지 않는 동물소개 입니다."),
-
     // web administrator
     WEB_ADMIN_NOT_FOUND(404, "해당 웹 관리자가 존재하지 않습니다."),
     WEB_ADMIN_EXIST(409, "이미 가입된 웹 관리자 이메일입니다."),
 
     PASSWORD_MISMATCH(401, "비밀번호가 일치하지 않습니다."),
-
-    //event
-    EVENT_NOT_FOUND(404, "해당 이벤트가 존재하지 않습니다."),
-
-    //news
-    NEWS_NOT_FOUND(404, "해당 뉴스가 존재하지 않습니다."),
 
     // general
     BAD_REQUEST(400, "잘못된 요청입니다."),
@@ -59,14 +44,8 @@ public enum ErrorCode {
     FILE_UPLOAD_FAIL(500, "파일을 업로드하는중 문제가 발생했습니다."),
     FILE_DELETE_FAIL(500, "파일을 삭제하던 중 문제가 발생했습니다."),
 
-    //partnership
-    PARTNERSHIP_NOT_FOUND(404, "해당 제휴문의를 찾을 수 없습니다."),
-
     //file
     FILE_NOT_FOUND(404, "파일을 찾을 수 없습니다."),
-
-    //gallery
-    GALLERY_NOT_FOUND(404, "존재하지 않는 갤러리입니다."),
 
     //notice
     NOTICE_NOT_FOUND(404, "존재하지 않는 공지사항입니다."),
