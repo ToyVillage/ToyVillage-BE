@@ -1,6 +1,6 @@
 package com.command.toyvillage_server.domain.app.excel.service.dto;
 
-import com.command.toyvillage_server.domain.web.file.domain.File;
+import com.command.toyvillage_server.domain.app.file.domain.File;
 
 import java.util.List;
 

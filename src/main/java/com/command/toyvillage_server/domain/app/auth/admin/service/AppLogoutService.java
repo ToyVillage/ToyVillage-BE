@@ -1,6 +1,6 @@
 package com.command.toyvillage_server.domain.app.auth.admin.service;
 
-import com.command.toyvillage_server.domain.web.auth.admin.domain.repository.RefreshTokenRepository;
+import com.command.toyvillage_server.domain.app.auth.admin.domain.repository.RefreshTokenRepository;
 import com.command.toyvillage_server.global.security.jwt.JwtTokenProvider;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;

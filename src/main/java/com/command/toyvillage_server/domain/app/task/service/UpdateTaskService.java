@@ -9,8 +9,8 @@ import com.command.toyvillage_server.domain.app.task.presentation.dto.events.Tas
 import com.command.toyvillage_server.domain.app.task.presentation.dto.request.TaskRequest;
 import com.command.toyvillage_server.domain.app.workreport.domain.WorkReport;
 import com.command.toyvillage_server.domain.app.workreport.domain.repository.WorkReportRepository;
-import com.command.toyvillage_server.domain.web.file.domain.File;
-import com.command.toyvillage_server.domain.web.file.service.FileFacade;
+import com.command.toyvillage_server.domain.app.file.domain.File;
+import com.command.toyvillage_server.domain.app.file.service.FileFacade;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Service;

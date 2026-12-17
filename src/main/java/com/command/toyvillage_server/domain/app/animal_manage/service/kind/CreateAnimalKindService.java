@@ -8,8 +8,8 @@ import com.command.toyvillage_server.domain.app.animal_manage.domain.repository.
 import com.command.toyvillage_server.domain.app.animal_manage.domain.repository.AnimalLegalStatusRepository;
 import com.command.toyvillage_server.domain.app.animal_manage.exception.AnimalLegalStatusNotFoundException;
 import com.command.toyvillage_server.domain.app.animal_manage.presentation.dto.request.AnimalKindRequest;
-import com.command.toyvillage_server.domain.web.file.domain.repository.FileRepository;
-import com.command.toyvillage_server.domain.web.file.exception.FileNotFoundException;
+import com.command.toyvillage_server.domain.app.file.domain.repository.FileRepository;
+import com.command.toyvillage_server.domain.app.file.exception.FileNotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

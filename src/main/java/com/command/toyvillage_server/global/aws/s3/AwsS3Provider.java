@@ -1,6 +1,6 @@
 package com.command.toyvillage_server.global.aws.s3;
 
-import com.command.toyvillage_server.domain.web.file.domain.repository.FileRepository;
+import com.command.toyvillage_server.domain.app.file.domain.repository.FileRepository;
 import com.command.toyvillage_server.global.aws.s3.exception.FileDeleteFailException;
 import com.command.toyvillage_server.global.aws.s3.exception.FileEmptyException;
 import com.command.toyvillage_server.global.aws.s3.exception.FileUploadFailException;

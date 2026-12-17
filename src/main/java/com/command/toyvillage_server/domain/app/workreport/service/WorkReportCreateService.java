@@ -12,8 +12,8 @@ import com.command.toyvillage_server.domain.app.workreport.domain.repository.Wor
 import com.command.toyvillage_server.domain.app.workreport.exception.WorkNotFoundException;
 import com.command.toyvillage_server.domain.app.workreport.exception.WorkReportAlreadyExistsException;
 import com.command.toyvillage_server.domain.app.workreport.presentation.dto.request.WorkReportRequest;
-import com.command.toyvillage_server.domain.web.file.domain.File;
-import com.command.toyvillage_server.domain.web.file.service.FileFacade;
+import com.command.toyvillage_server.domain.app.file.domain.File;
+import com.command.toyvillage_server.domain.app.file.service.FileFacade;
 import lombok.RequiredArgsConstructor;
 import org.hibernate.exception.ConstraintViolationException;
 import org.springframework.context.ApplicationEventPublisher;

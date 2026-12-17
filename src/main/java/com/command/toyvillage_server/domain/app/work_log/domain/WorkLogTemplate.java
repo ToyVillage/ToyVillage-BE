@@ -5,7 +5,7 @@ import jakarta.persistence.*;
 import com.command.toyvillage_server.domain.app.work_log.exception.WorkLogAnswerRequiredException;
 import com.command.toyvillage_server.domain.app.work_log.exception.WorkLogQuestionNotFoundException;
 import com.command.toyvillage_server.domain.app.work_log.exception.WorkLogSectionNotFoundException;
-import com.command.toyvillage_server.domain.web.file.domain.File;
+import com.command.toyvillage_server.domain.app.file.domain.File;
 import lombok.AccessLevel;
 import lombok.Builder;
 import lombok.Getter;

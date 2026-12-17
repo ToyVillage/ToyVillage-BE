@@ -5,7 +5,7 @@ import com.command.toyvillage_server.domain.app.task.domain.Task;
 import com.command.toyvillage_server.domain.app.workreport.exception.WorkAlreadyApprovedException;
 import com.command.toyvillage_server.domain.app.workreport.exception.WorkNotFoundException;
 import com.command.toyvillage_server.domain.app.workreport.exception.WorkNotRejectedException;
-import com.command.toyvillage_server.domain.web.file.domain.File;
+import com.command.toyvillage_server.domain.app.file.domain.File;
 import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.Builder;

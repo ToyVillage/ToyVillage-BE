@@ -12,7 +12,7 @@ import com.command.toyvillage_server.domain.app.animal_manage.domain.AnimalManag
 import com.command.toyvillage_server.domain.app.animal_manage.domain.AnimalObservation;
 import com.command.toyvillage_server.domain.app.animal_manage.domain.repository.AnimalObservationFileRepository;
 import com.command.toyvillage_server.domain.app.animal_manage.domain.repository.AnimalObservationRepository;
-import com.command.toyvillage_server.domain.web.file.domain.File;
+import com.command.toyvillage_server.domain.app.file.domain.File;
 
 import java.time.LocalDate;
 import java.util.ArrayList;

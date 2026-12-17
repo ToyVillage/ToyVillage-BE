@@ -1,7 +1,7 @@
 package com.command.toyvillage_server.domain.app.animal_manage.domain;
 
 import com.command.toyvillage_server.domain.app.animal_manage.domain.enums.AnimalGender;
-import com.command.toyvillage_server.domain.web.file.domain.File;
+import com.command.toyvillage_server.domain.app.file.domain.File;
 import jakarta.persistence.*;
 import lombok.*;
 

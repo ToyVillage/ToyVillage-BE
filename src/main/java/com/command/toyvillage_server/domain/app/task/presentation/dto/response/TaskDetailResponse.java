@@ -6,7 +6,7 @@ import com.command.toyvillage_server.domain.app.task.domain.TaskPriority;
 import com.command.toyvillage_server.domain.app.task.domain.TaskStatus;
 import com.command.toyvillage_server.domain.app.workreport.domain.Status;
 import com.command.toyvillage_server.domain.app.workreport.domain.WorkReport;
-import com.command.toyvillage_server.domain.web.file.presentation.dto.response.FileResponse;
+import com.command.toyvillage_server.domain.app.file.presentation.dto.response.FileResponse;
 import lombok.Builder;
 
 import java.time.LocalDate;

@@ -2,7 +2,7 @@ package com.command.toyvillage_server.domain.app.work_log.presentation.dto.respo
 
 import com.command.toyvillage_server.domain.app.work_log.domain.WorkLogAnswer;
 import com.command.toyvillage_server.domain.app.work_log.domain.enums.QuestionType;
-import com.command.toyvillage_server.domain.web.file.presentation.dto.response.FileResponse;
+import com.command.toyvillage_server.domain.app.file.presentation.dto.response.FileResponse;
 import lombok.Builder;
 
 import java.util.List;

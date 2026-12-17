@@ -2,7 +2,7 @@ package com.command.toyvillage_server.domain.app.animal_manage.presentation.dto.
 
 import com.command.toyvillage_server.domain.app.animal_manage.domain.AnimalObservation;
 import com.command.toyvillage_server.domain.app.animal_manage.domain.AnimalObservationFile;
-import com.command.toyvillage_server.domain.web.file.presentation.dto.response.FileResponse;
+import com.command.toyvillage_server.domain.app.file.presentation.dto.response.FileResponse;
 import lombok.Builder;
 
 import java.time.LocalDate;

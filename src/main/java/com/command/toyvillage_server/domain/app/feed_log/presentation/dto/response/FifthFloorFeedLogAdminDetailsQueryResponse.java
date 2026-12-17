@@ -2,7 +2,7 @@ package com.command.toyvillage_server.domain.app.feed_log.presentation.dto.respo
 
 import com.command.toyvillage_server.domain.app.feed_log.domain.FifthFloorFeedLog;
 import com.command.toyvillage_server.domain.app.feed_log.domain.Unit;
-import com.command.toyvillage_server.domain.web.file.presentation.dto.response.FileResponse;
+import com.command.toyvillage_server.domain.app.file.presentation.dto.response.FileResponse;
 import lombok.Builder;
 
 import java.time.LocalDateTime;
